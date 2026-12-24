@@ -2,6 +2,8 @@
 
 Protótipo de criação de relatórios de vendas com assistência simulada. A pessoa descreve uma análise, revisa a proposta e confirma o salvamento.
 
+[Acessar o protótipo](https://areco-five.vercel.app/) · [Assistir ao vídeo](https://drive.google.com/file/d/1k-gdVZHJLra0V4XRXBepUhwwXIIbwiU3/view?usp=drive_link) · [Repositório](https://github.com/thaleshgabriel/areco/)
+
 ## Problema
 
 Uma analista de negócios pode saber qual pergunta precisa responder sem saber como traduzi-la para métrica, agrupamento e período na configuração de um relatório. Uma escolha incorreta pode gerar uma leitura enganosa; conferir todos os campos manualmente também acrescenta esforço. Este protótipo explora se uma proposta editável, acompanhada de uma prévia, ajuda a configurar e conferir o relatório.
@@ -79,7 +81,7 @@ O modelo de produto e a cobertura do enunciado estão em [docs/modelo-produto.md
 
 ## Vídeo e roteiro
 
-
+[Assistir ao vídeo de apresentação](https://drive.google.com/file/d/1k-gdVZHJLra0V4XRXBepUhwwXIIbwiU3/view?usp=drive_link).
 
 ## Com mais tempo
 
